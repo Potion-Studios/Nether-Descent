@@ -1,5 +1,6 @@
 # 1.0.15
 - Fix Occasional Crash on Forge Client Startup from Registering Block Render Types
+- Fix Door LootTables
 
 # 1.0.14
 - Fix Missing Texture in Nether Descent Advancement Screen
