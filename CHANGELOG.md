@@ -1,5 +1,5 @@
 # 1.0.15
-- Fix Door LootTables
+- Fix Door and Bookshelve LootTables
 
 # 1.0.14
 - Add missing Recipes for Pendorite Chain, Grate, Embur and Arisian Moss Carpets
