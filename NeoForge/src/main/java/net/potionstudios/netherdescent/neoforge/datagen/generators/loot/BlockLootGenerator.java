@@ -107,6 +107,8 @@ class BlockLootGenerator extends BlockLootSubProvider {
         add(NetherDescentBlocks.EMBUR_MOSS_CARPET.get(), this::createMossyCarpetBlockDrops);
         add(NetherDescentBlocks.ARISIAN_MOSS_CARPET.get(), this::createMossyCarpetBlockDrops);
         add(NetherDescentBlocks.ARISIAN_LEAVES.get(), createLeavesDrops(NetherDescentBlocks.ARISIAN_LEAVES.get(), NetherDescentBlocks.ARISIAN.growerItem().get(), NORMAL_LEAVES_SAPLING_CHANCES));
+
+        add(NetherDescentBlocks.PENDORITE_CAMPFIRE.get(), (block) -> this.createSilkTouchDispatchTable(block, this.applyExplosionCondition(block, LootItem.lootTableItem(NetherDescentItems.PENDORITE_INGOT.get()).apply(SetItemCountFunction.setCount(ConstantValue.exactly(2.0F))))));
     }
 
     private LootTable.Builder createMossyCarpetBlockDrops(Block block) {

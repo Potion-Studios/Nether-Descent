@@ -1,6 +1,5 @@
 package net.potionstudios.netherdescent.neoforge.datagen.generators.loot;
 
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableSubProvider;
 import net.minecraft.resources.ResourceKey;
@@ -15,10 +14,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.function.BiConsumer;
 
-public class ChestLootGenerator implements LootTableSubProvider {
-    public ChestLootGenerator(HolderLookup.Provider provider) {
-    }
-
+public record ChestLootGenerator() implements LootTableSubProvider {
     @Override
     public void generate(@NotNull BiConsumer<ResourceKey<LootTable>, LootTable.Builder> output) {
         output.accept(NetherDescent.key(Registries.LOOT_TABLE, "chests/nether_bridge"),
