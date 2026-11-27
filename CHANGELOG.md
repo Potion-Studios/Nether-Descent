@@ -1,6 +1,7 @@
 # 1.0.15
 - Fix Occasional Crash on Forge Client Startup from Registering Block Render Types
-- Fix Door and Bookshelve LootTables
+- Fix Door, Bookshelves, and Pendorite Campfire LootTables
+- Make Wailing Grass and Embur Cave Moss Compostable
 
 # 1.0.14
 - Fix Missing Texture in Nether Descent Advancement Screen
