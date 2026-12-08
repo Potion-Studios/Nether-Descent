@@ -2,7 +2,10 @@ package net.potionstudios.netherdescent.world.level.block.plants;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.monster.piglin.PiglinAi;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -17,6 +20,7 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
+import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.material.Fluids;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -78,21 +82,21 @@ public class HangingDoublePlantBlock extends NetherDescentDoublePlantBlock {
 		else super.setPlacedBy(level, pos, state, placer, stack);
 	}
 
-//	@Override
-//	public @NotNull BlockState playerWillDestroy(@NotNull Level level, @NotNull BlockPos pos, @NotNull BlockState state, @NotNull Player player) {
-//		if (!level.isClientSide() && state.getValue(HANGING)) {
-//			if (player.isCreative())
-//				preventDropFromBottomPart(level, pos, state, player);
-//			else dropResources(state, level, pos, null, player, player.getMainHandItem());
-//			this.spawnDestroyParticles(level, player, pos, state);
-//			if (state.is(BlockTags.GUARDED_BY_PIGLINS))
-//				PiglinAi.angerNearbyPiglins(player, false);
-//
-//			level.gameEvent(GameEvent.BLOCK_DESTROY, pos, GameEvent.Context.of(player, state));
-//			return state;
-//		}
-//		return super.playerWillDestroy(level, pos, state, player);
-//	}
+	@Override
+	public @NotNull BlockState playerWillDestroy(@NotNull Level level, @NotNull BlockPos pos, @NotNull BlockState state, @NotNull Player player) {
+		if (!state.getValue(HANGING)) return super.playerWillDestroy(level, pos, state, player);
+
+		if (!level.isClientSide()) {
+			if (player.isCreative()) preventDropFromBottomPart(level, pos, state, player);
+			else dropResources(state, level, pos, null, player, player.getMainHandItem());
+		}
+		this.spawnDestroyParticles(level, player, pos, state);
+		if (state.is(BlockTags.GUARDED_BY_PIGLINS) && level instanceof ServerLevel)
+			PiglinAi.angerNearbyPiglins(player, false);
+
+		level.gameEvent(GameEvent.BLOCK_DESTROY, pos, GameEvent.Context.of(player, state));
+		return state;
+	}
 
 	protected static void preventDropFromBottomPart(@NotNull Level level, @NotNull BlockPos pos, BlockState state, @NotNull Player player) {
 		DoubleBlockHalf doubleBlockHalf = state.getValue(HALF);
