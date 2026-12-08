@@ -6,8 +6,8 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.BonemealableBlock;
+import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.NonNull;
 
@@ -22,7 +22,8 @@ public class BonemealAbleHangingBushBlock extends HangingNDBushBlock implements 
 
 	@Override
 	public boolean isValidBonemealTarget(@NonNull LevelReader level, @NonNull BlockPos pos, @NonNull BlockState state) {
-		return true;
+		BlockPos growthPos = state.getValue(HANGING) ? pos.below() : pos.above();
+		return level.getBlockState(growthPos).isAir();
 	}
 
 	@Override
@@ -31,11 +32,13 @@ public class BonemealAbleHangingBushBlock extends HangingNDBushBlock implements 
 	}
 
 	@Override
-	public void performBonemeal(ServerLevel level, @NonNull RandomSource random, BlockPos pos, @NonNull BlockState state) {
-		if (level.getBlockState(pos.above()).isAir()) {
-			BlockState blockState = block.get().defaultBlockState().setValue(HangingDoublePlantBlock.HANGING, true);
-			level.setBlock(pos, blockState, 2);
-			level.setBlock(pos.above(), blockState.setValue(NetherDescentDoublePlantBlock.HALF, DoubleBlockHalf.UPPER), 2);
-		}
+	public void performBonemeal(ServerLevel level, @NonNull RandomSource random, @NonNull BlockPos pos, @NonNull BlockState state) {
+		boolean hanging = state.getValue(HANGING);
+		BlockPos growthPos = hanging ? pos.below() : pos.above();
+		if (!level.getBlockState(growthPos).isAir()) return;
+
+		BlockState blockState = block.get().defaultBlockState().setValue(HangingDoublePlantBlock.HANGING, hanging);
+		if (hanging) HangingDoublePlantBlock.placeHangingAt(level, blockState, pos, 2);
+		else DoublePlantBlock.placeAt(level, blockState, pos, 2);
 	}
 }
