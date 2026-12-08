@@ -1,3 +1,6 @@
+# 1.0.16
+- Fix Bonemealing Arisian Sprouts and Dandelions causing them to break instead of growing tall variant
+
 # 1.0.15
 - Fix Door, Bookshelves, and Pendorite Campfire LootTables
 - Make Wailing Grass and Embur Cave Moss Compostable
