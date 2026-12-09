@@ -1,5 +1,6 @@
 # 1.0.16
 - Fix Bonemealing Arisian Sprouts and Dandelions causing them to break instead of growing tall variant
+- Add Null Check to FlameFeatureRendererMixin to prevent crashing with certain mods
 
 # 1.0.15
 - Fix Door, Bookshelves, and Pendorite Campfire LootTables

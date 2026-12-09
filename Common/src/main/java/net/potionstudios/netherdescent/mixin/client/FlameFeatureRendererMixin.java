@@ -20,14 +20,14 @@ public abstract class FlameFeatureRendererMixin {
 
 	@WrapOperation(method = "renderFlame", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/resources/model/sprite/AtlasManager;get(Lnet/minecraft/client/resources/model/sprite/SpriteId;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;", ordinal = 0))
 	private TextureAtlasSprite wrapSprite0(AtlasManager instance, SpriteId sprite, Operation<TextureAtlasSprite> original, PoseStack.Pose pose, MultiBufferSource bufferSource, EntityRenderState state, Quaternionf rotation, AtlasManager atlasManager) {
-		if (state.entityType.builtInRegistryHolder().is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
+		if (state.entityType != null && state.entityType.builtInRegistryHolder().is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
 			return original.call(instance, Sheets.BLOCKS_MAPPER.defaultNamespaceApply("soul_fire_0"));
 		return original.call(instance, sprite);
 	}
 
 	@WrapOperation(method = "renderFlame", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/resources/model/sprite/AtlasManager;get(Lnet/minecraft/client/resources/model/sprite/SpriteId;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;", ordinal = 1))
 	private TextureAtlasSprite wrapSprite1(AtlasManager instance, SpriteId sprite, Operation<TextureAtlasSprite> original, PoseStack.Pose pose, MultiBufferSource bufferSource, EntityRenderState state, Quaternionf rotation, AtlasManager atlasManager) {
-		if (state.entityType.builtInRegistryHolder().is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
+		if (state.entityType != null && state.entityType.builtInRegistryHolder().is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
 			return original.call(instance, Sheets.BLOCKS_MAPPER.defaultNamespaceApply("soul_fire_1"));
 		return original.call(instance, sprite);
 	}
