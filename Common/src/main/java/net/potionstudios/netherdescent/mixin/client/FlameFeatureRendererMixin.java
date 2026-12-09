@@ -21,14 +21,14 @@ public abstract class FlameFeatureRendererMixin {
 
 	@WrapOperation(method = "renderFlame", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/resources/model/AtlasManager;get(Lnet/minecraft/client/resources/model/Material;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;", ordinal = 0))
 	private TextureAtlasSprite wrapSprite0(AtlasManager instance, Material material, Operation<TextureAtlasSprite> original, PoseStack.Pose pose, MultiBufferSource bufferSource, EntityRenderState renderState, Quaternionf rotation, AtlasManager atlasManager) {
-		if (renderState.entityType.is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
+		if (renderState.entityType != null && renderState.entityType.is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
 			return original.call(instance, new Material(TextureAtlas.LOCATION_BLOCKS, Identifier.withDefaultNamespace("block/soul_fire_0")));
 		return original.call(instance, material);
 	}
 
 	@WrapOperation(method = "renderFlame", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/resources/model/AtlasManager;get(Lnet/minecraft/client/resources/model/Material;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;", ordinal = 1))
 	private TextureAtlasSprite wrapSprite1(AtlasManager instance, Material material, Operation<TextureAtlasSprite> original, PoseStack.Pose pose, MultiBufferSource bufferSource, EntityRenderState renderState, Quaternionf rotation, AtlasManager atlasManager) {
-		if (renderState.entityType.is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
+		if (renderState.entityType != null && renderState.entityType.is(NetherDescentEntityTypeTags.SOUL_FIRE_FLAME))
 			return original.call(instance, new Material(TextureAtlas.LOCATION_BLOCKS, Identifier.withDefaultNamespace("block/soul_fire_1")));
 		return original.call(instance, material);
 	}
