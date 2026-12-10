@@ -112,12 +112,22 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${{ steps.gate.outputs.version }}"
+          gh release view "$TAG" --json assets --jq '.assets[].name' |
+            while IFS= read -r asset; do
+              case "$asset" in
+                *-dev-shadow.jar|*-sources.jar|*-dev.jar)
+                  gh release delete-asset "$TAG" "$asset" --yes
+                  ;;
+              esac
+            done
+
           find Fabric/build/libs NeoForge/build/libs Forge/build/libs \
+            -type f \
             -name "*.jar" \
             ! -name "*-dev-shadow.jar" \
             ! -name "*-sources.jar" \
             ! -name "*-dev.jar" \
-            2>/dev/null | xargs gh release upload "$TAG" --clobber
+            -print0 2>/dev/null | xargs -0 -r gh release upload "$TAG" --clobber
 
       - name: Bump patch version and add SNAPSHOT
         if: steps.gate.outputs.is_release == 'true' && steps.release_check.outputs.release_exists == 'false'
