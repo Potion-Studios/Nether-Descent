@@ -16,11 +16,13 @@
       "type": "minecraft:replaceable"
     },
     "canopy_location": "netherdescent:features/cages/wailing_cage_canopy1",
+    "decorators": [],
     "height": {
       "type": "minecraft:biased_to_bottom",
       "max_inclusive": 12,
       "min_inclusive": 12
     },
+    "height_limit_behavior": "WORLD_HEIGHT_PASS_REMOVE_BLOCKS",
     "leaves_provider": [
       {
         "type": "minecraft:weighted_state_provider",
@@ -86,6 +88,7 @@
     ],
     "max_log_depth": 4,
     "orientation": "UPSIDE_DOWN",
+    "random_rotation": true,
     "replace_from_nbt": {},
     "tree_filter_behavior": "PASSTHROUGH"
   }

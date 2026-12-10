@@ -43,6 +43,7 @@
       "max_inclusive": 10,
       "min_inclusive": 6
     },
+    "height_limit_behavior": "WORLD_HEIGHT_PASS_REMOVE_BLOCKS",
     "leaves_provider": [
       {
         "type": "minecraft:simple_state_provider",
@@ -67,6 +68,8 @@
       "minecraft:crimson_stem"
     ],
     "max_log_depth": 4,
+    "orientation": "STANDARD",
+    "random_rotation": true,
     "replace_from_nbt": {},
     "tree_filter_behavior": "PASSTHROUGH"
   }
