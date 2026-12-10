@@ -1,6 +1,7 @@
 # 1.0.16
 - Fix Bonemealing Arisian Sprouts and Dandelions causing them to break instead of growing tall variant
 - Add Null Check to FlameFeatureRendererMixin to prevent crashing with certain mods
+- Fix Embur Roots Bonemeal destroying the block above it when growing into TALL_EMBUR_ROOTS
 
 # 1.0.15
 - Fix Door, Bookshelves, and Pendorite Campfire LootTables
