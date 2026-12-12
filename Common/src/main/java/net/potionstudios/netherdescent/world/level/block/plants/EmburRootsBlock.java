@@ -20,7 +20,7 @@ public class EmburRootsBlock extends RootsBlock implements BonemealableBlock {
 
     @Override
     public boolean isValidBonemealTarget(@NonNull LevelReader level, @NonNull BlockPos pos, @NonNull BlockState state) {
-        return NetherDescentBlocks.TALL_EMBUR_ROOTS.get().defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()) && level.isInsideBuildHeight(pos.above());
+        return NetherDescentBlocks.TALL_EMBUR_ROOTS.get().defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()) && level.isInsideBuildHeight(pos.above().getY());
     }
 
     @Override
