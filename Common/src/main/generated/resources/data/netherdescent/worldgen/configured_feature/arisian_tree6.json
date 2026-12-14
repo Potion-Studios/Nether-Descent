@@ -89,7 +89,7 @@
       "max_inclusive": 30,
       "min_inclusive": 16
     },
-    "height_limit_behavior": "DEFAULT",
+    "height_limit_behavior": "WORLD_HEIGHT_PASS_REMOVE_BLOCKS",
     "leaves_provider": [
       {
         "type": "minecraft:simple_state_provider",

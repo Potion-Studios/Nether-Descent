@@ -2,7 +2,7 @@ package net.potionstudios.netherdescent.data.worldgen.features;
 
 import com.google.common.collect.ImmutableList;
 import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.TYGFeatures;
-import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.configurations.TreeFromStructureNBTConfig;
+import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.configurations.HeightLimitBehavior;
 import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.configurations.TreeFromStructureNBTConfigV2;
 import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.configurations.TreeLogFilterBehavior;
 import dev.corgitaco.ohthetreesyoullgrow.world.level.levelgen.feature.configurations.treedecorators.AttachedToLogsDecorator;
@@ -58,6 +58,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_root_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_root_canopy1"))
                     .height(BiasedToBottomInt.of(2, 45))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -68,6 +69,7 @@ public class NetherDescentTreeFeatures {
                     .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .logsPlacementFilter(BlockPredicate.not(BlockPredicate.anyOf(BlockPredicate.matchesBlocks(Blocks.BEDROCK), BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))))
+
                     .build()
     );
 
@@ -77,6 +79,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_root_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_root_canopy2"))
                     .height(BiasedToBottomInt.of(2, 45))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -96,6 +99,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_root_trunk3"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_root_canopy3"))
                     .height(BiasedToBottomInt.of(2, 45))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -115,6 +119,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy1"))
                     .height(BiasedToBottomInt.of(2, 4))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -134,6 +139,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy2"))
                     .height(BiasedToBottomInt.of(4, 6))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -153,6 +159,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk3"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy3"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -172,6 +179,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk4"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy4"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -191,6 +199,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk5"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy5"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -210,6 +219,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk6"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy6"))
                     .height(BiasedToBottomInt.of(16, 30))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_HYPHAE))
@@ -229,6 +239,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_large_bush_trunk"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_large_bush_canopy"))
                     .height(BiasedToBottomInt.of(2, 3))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get())))
                     .logTarget(Set.of(NetherDescentBlocks.ARISIAN.logstem()))
@@ -274,6 +285,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy1"))
                     .height(BiasedToBottomInt.of(2, 4))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -292,6 +304,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy2"))
                     .height(BiasedToBottomInt.of(4, 6))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -310,6 +323,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk3"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy3"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -328,6 +342,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk4"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy4"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -346,6 +361,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk5"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy5"))
                     .height(BiasedToBottomInt.of(11, 26))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_STEM))
@@ -364,6 +380,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_trunk6"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_canopy6"))
                     .height(BiasedToBottomInt.of(16, 30))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get()), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.WARPED_HYPHAE))
@@ -393,6 +410,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/arisian/arisian_large_bush_trunk"))
                     .canopyLocation(NetherDescent.id("features/trees/arisian/arisian_large_bush_canopy"))
                     .height(BiasedToBottomInt.of(2, 3))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.ARISIAN_LEAVES.get())))
                     .logTarget(Set.of(NetherDescentBlocks.ARISIAN.logstem()))
@@ -424,15 +442,16 @@ public class NetherDescentTreeFeatures {
     //BONE TREES -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> BONE_TREE1 = ConfiguredFeaturesUtil.createConfiguredFeature("bone_tree1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk1"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy1"))
                     .height(BiasedToBottomInt.of(5, 20))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get())))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(FUNGAL_BULBS_WALL_UP_DOWN.get()))
@@ -441,15 +460,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> BONE_TREE2 = ConfiguredFeaturesUtil.createConfiguredFeature("bone_tree2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk2"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy2"))
                     .height(BiasedToBottomInt.of(7, 22))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get())))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(FUNGAL_BULBS_WALL_UP_DOWN.get()))
@@ -458,15 +478,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> BONE_TREE3 = ConfiguredFeaturesUtil.createConfiguredFeature("bone_tree3",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk3"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy3"))
                     .height(BiasedToBottomInt.of(4, 20))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get())))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(FUNGAL_BULBS_WALL_UP_DOWN.get()))
@@ -475,15 +496,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> BONE_TREE4 = ConfiguredFeaturesUtil.createConfiguredFeature("bone_tree4",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk4"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy4"))
                     .height(BiasedToBottomInt.of(7, 25))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.CRIMSON_CARPET.get())))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(FUNGAL_BULBS_WALL_UP_DOWN.get()))
@@ -492,76 +514,80 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> HANGING_BONE_TREE1 = ConfiguredFeaturesUtil.createConfiguredFeature("hanging_bone_tree1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk1"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy1"))
                     .height(BiasedToBottomInt.of(5, 20))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.BONE_BLOCK)))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR, FUNGAL_BULBS_WALL_UP_DOWN.get()))
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .logsPlacementFilter(BlockPredicate.not(BlockPredicate.anyOf(BlockPredicate.matchesBlocks(Blocks.BEDROCK), BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))))
                     .build()
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> HANGING_BONE_TREE2 = ConfiguredFeaturesUtil.createConfiguredFeature("hanging_bone_tree2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk2"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy2"))
                     .height(BiasedToBottomInt.of(7, 25))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.BONE_BLOCK)))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR, FUNGAL_BULBS_WALL_UP_DOWN.get()))
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .logsPlacementFilter(BlockPredicate.not(BlockPredicate.anyOf(BlockPredicate.matchesBlocks(Blocks.BEDROCK), BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))))
                     .build()
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> HANGING_BONE_TREE3 = ConfiguredFeaturesUtil.createConfiguredFeature("hanging_bone_tree3",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk3"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy3"))
                     .height(BiasedToBottomInt.of(4, 20))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.BONE_BLOCK)))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR, FUNGAL_BULBS_WALL_UP_DOWN.get()))
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .logsPlacementFilter(BlockPredicate.not(BlockPredicate.anyOf(BlockPredicate.matchesBlocks(Blocks.BEDROCK), BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))))
                     .build()
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> HANGING_BONE_TREE4 = ConfiguredFeaturesUtil.createConfiguredFeature("hanging_bone_tree4",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/bones/bone_trunk4"))
                     .canopyLocation(NetherDescent.id("features/bones/bone_canopy4"))
                     .height(BiasedToBottomInt.of(7, 25))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.BONE_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.BONE_BLOCK)))
                     .logTarget(Set.of(Blocks.BONE_BLOCK))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR, FUNGAL_BULBS_WALL_UP_DOWN.get()))
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .logsPlacementFilter(BlockPredicate.not(BlockPredicate.anyOf(BlockPredicate.matchesBlocks(Blocks.BEDROCK), BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))))
                     .build()
@@ -593,15 +619,16 @@ public class NetherDescentTreeFeatures {
 
     //CRIMSON TREES ----------------------------------------------------------------------------------------------------------------------------------------
     public static final ResourceKey<ConfiguredFeature<?, ?>> CRIMSON_FUNGI_TREE1 = ConfiguredFeaturesUtil.createConfiguredFeature("crimson_fungi_tree1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_canopy1"))
                     .height(BiasedToBottomInt.of(8, 12))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.CRIMSON_STEM))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK)))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR))
@@ -610,15 +637,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> CRIMSON_FUNGI_TREE2 = ConfiguredFeaturesUtil.createConfiguredFeature("crimson_fungi_tree2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_canopy2"))
                     .height(BiasedToBottomInt.of(7, 12))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.CRIMSON_STEM))
-                    .leavesProvider(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK))
+                    .leavesProvider(List.of(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK)))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.BASE_STONE_NETHER))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(WEEPING_VINES_DECORATOR))
@@ -632,6 +660,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_canopy1"))
                     .height(BiasedToBottomInt.of(8, 10))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.CRIMSON_STEM))
                     .leavesProvider(List.of(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
@@ -651,6 +680,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/crimson/crimson_fungi_canopy2"))
                     .height(BiasedToBottomInt.of(7, 10))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(Blocks.CRIMSON_STEM))
                     .leavesProvider(List.of(BlockStateProvider.simple(Blocks.NETHER_WART_BLOCK), BlockStateProvider.simple(Blocks.SHROOMLIGHT)))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
@@ -686,15 +716,16 @@ public class NetherDescentTreeFeatures {
 
     //SYTHIAN TREES ----------------------------------------------------------------------------------------------------------------------------------------
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE1 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy1"))
                     .height(BiasedToBottomInt.of(9, 12))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(5)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -704,15 +735,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE2 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy2"))
                     .height(BiasedToBottomInt.of(10, 14))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -722,15 +754,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE3 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree3",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk3"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy3"))
                     .height(BiasedToBottomInt.of(15, 20))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -740,15 +773,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE4 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree4",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk4"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy4"))
                     .height(BiasedToBottomInt.of(18, 25))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -758,15 +792,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE5 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree5",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk5"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy5"))
                     .height(BiasedToBottomInt.of(20, 40))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -776,15 +811,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> SYTHIAN_FUNGI_TREE6 = ConfiguredFeaturesUtil.createConfiguredFeature("sythian_fungi_tree6",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_trunk6"))
                     .canopyLocation(NetherDescent.id("features/trees/sythian/sythian_fungi_canopy6"))
                     .height(BiasedToBottomInt.of(21, 22))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.SYTHIAN_WART_BLOCK.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
-                    .leavesTarget(Set.of(Blocks.OAK_LEAVES))
+                    .leavesTarget(List.of(Blocks.OAK_LEAVES))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(SYTHIAN_WALL_ROOTS.get()))
@@ -812,15 +848,16 @@ public class NetherDescentTreeFeatures {
     public static final Supplier<HornetNestDecorator> HORNET_NEST_DECORATOR = () -> new HornetNestDecorator(0.15F);
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART1 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart1_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart1_canopy"))
                     .height(BiasedToBottomInt.of(2, 4))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -830,15 +867,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART2 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart2_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart2_canopy"))
                     .height(BiasedToBottomInt.of(4, 8))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -848,15 +886,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART3 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart3",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart3_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart3_canopy"))
                     .height(BiasedToBottomInt.of(6, 10))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -866,15 +905,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART4 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart4",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart4_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart4_canopy"))
                     .height(BiasedToBottomInt.of(10, 14))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -884,15 +924,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART5 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart5",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart5_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart5_canopy"))
                     .height(BiasedToBottomInt.of(14, 18))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -902,15 +943,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART6 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart6",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart6_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart6_canopy"))
                     .height(BiasedToBottomInt.of(11, 15))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -920,15 +962,16 @@ public class NetherDescentTreeFeatures {
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMBUR_WART7 = ConfiguredFeaturesUtil.createConfiguredFeature("embur_wart7",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/warts/embur/wart7_stem"))
                     .canopyLocation(NetherDescent.id("features/warts/embur/wart7_canopy"))
                     .height(BiasedToBottomInt.of(11, 15))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR.logstem()))
-                    .leavesProvider(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState()))
+                    .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.EMBUR_GEL_BLOCK.get().defaultBlockState())))
                     .logTarget(Set.of(Blocks.CRIMSON_STEM))
-                    .leavesTarget(Set.of(Blocks.NETHER_WART_BLOCK))
+                    .leavesTarget(List.of(Blocks.NETHER_WART_BLOCK))
                     .growableOn(BlockPredicate.matchesTag(BlockTags.NYLIUM))
                     .maxLogDepth(4)
                     .treeDecorators(ImmutableList.of(HORNET_NEST_DECORATOR.get(), EMBUR_GEL_VINES_DECORATOR.get()))
@@ -961,6 +1004,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_trunk1"))
                     .canopyLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_canopy1"))
                     .height(BiasedToBottomInt.of(4, 10))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.WAILING.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.WAILING_WART_BLOCK.get()), BlockStateProvider.simple(NetherDescentBlocks.WAILING_GILLS.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
@@ -979,6 +1023,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_trunk2"))
                     .canopyLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_canopy2"))
                     .height(BiasedToBottomInt.of(4, 10))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.WAILING.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.WAILING_WART_BLOCK.get()), BlockStateProvider.simple(NetherDescentBlocks.WAILING_GILLS.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
@@ -997,6 +1042,7 @@ public class NetherDescentTreeFeatures {
                     .baseLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_trunk3"))
                     .canopyLocation(NetherDescent.id("features/trees/wailing/wailing_fungi_canopy3"))
                     .height(BiasedToBottomInt.of(9, 19))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(BlockStateProvider.simple(NetherDescentBlocks.WAILING.logstem()))
                     .leavesProvider(List.of(BlockStateProvider.simple(NetherDescentBlocks.WAILING_WART_BLOCK.get()), BlockStateProvider.simple(NetherDescentBlocks.WAILING_GILLS.get())))
                     .logTarget(Set.of(Blocks.OAK_LOG))
@@ -1022,49 +1068,55 @@ public class NetherDescentTreeFeatures {
 
     //WAILING CAGES --------------------------------------------------------------------------------------------------------------------------------------------------------------
     public static final ResourceKey<ConfiguredFeature<?, ?>> WAILING_CAGE1 = ConfiguredFeaturesUtil.createConfiguredFeature("wailing_cage1",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/cages/wailing_cage_trunk1"))
                     .canopyLocation(NetherDescent.id("features/cages/wailing_cage_canopy1"))
                     .height(BiasedToBottomInt.of(12, 12))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
                             .add(Blocks.POLISHED_BLACKSTONE_BRICKS.defaultBlockState())
                             .add(Blocks.POLISHED_BLACKSTONE.defaultBlockState(), 5)
                             .add(Blocks.BLACKSTONE.defaultBlockState(), 5)
                             .add(Blocks.GILDED_BLACKSTONE.defaultBlockState(), 5)))
-                    .leavesProvider(new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
-                            .add(Blocks.BONE_BLOCK.defaultBlockState())
-                            .add(Blocks.CALCITE.defaultBlockState(), 3)
-                            .add(Blocks.BUDDING_AMETHYST.defaultBlockState(), 3)))
+                    .leavesProvider(List.of(
+                            new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
+                                    .add(Blocks.BONE_BLOCK.defaultBlockState())
+                                    .add(Blocks.CALCITE.defaultBlockState(), 3)
+                                    .add(Blocks.BUDDING_AMETHYST.defaultBlockState(), 3))
+                    ))
                     .logTarget(Set.of(Blocks.POLISHED_BLACKSTONE_BRICKS))
-                    .leavesTarget(Set.of(Blocks.BONE_BLOCK))
+                    .leavesTarget(List.of(Blocks.BONE_BLOCK))
                     .growableOn(BlockPredicate.matchesBlocks(Blocks.NETHERRACK, Blocks.SOUL_SOIL))
                     .maxLogDepth(4)
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .build()
     );
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> WAILING_CAGE2 = ConfiguredFeaturesUtil.createConfiguredFeature("wailing_cage2",
-            TYGFeatures.TREE_FROM_NBT_V1,
-            () -> new TreeFromStructureNBTConfig.Builder()
+            TYGFeatures.TREE_FROM_NBT_V2,
+            () -> new TreeFromStructureNBTConfigV2.Builder()
                     .baseLocation(NetherDescent.id("features/cages/wailing_cage_trunk2"))
                     .canopyLocation(NetherDescent.id("features/cages/wailing_cage_canopy2"))
                     .height(BiasedToBottomInt.of(48, 48))
+                    .heightLimitBehavior(HeightLimitBehavior.WORLD_HEIGHT_PASS_REMOVE_BLOCKS)
                     .logProvider(new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
                             .add(Blocks.POLISHED_BLACKSTONE_BRICKS.defaultBlockState())
                             .add(Blocks.POLISHED_BLACKSTONE.defaultBlockState(), 5)
                             .add(Blocks.BLACKSTONE.defaultBlockState(), 5)
                             .add(Blocks.GILDED_BLACKSTONE.defaultBlockState(), 5)))
-                    .leavesProvider(new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
-                            .add(Blocks.BONE_BLOCK.defaultBlockState())
-                            .add(Blocks.CALCITE.defaultBlockState(), 3)
-                            .add(Blocks.BUDDING_AMETHYST.defaultBlockState(), 3)))
+                    .leavesProvider(List.of(
+                            new WeightedStateProvider(new SimpleWeightedRandomList.Builder<BlockState>()
+                                    .add(Blocks.BONE_BLOCK.defaultBlockState())
+                                    .add(Blocks.CALCITE.defaultBlockState(), 3)
+                                    .add(Blocks.BUDDING_AMETHYST.defaultBlockState(), 3))
+                    ))
                     .logTarget(Set.of(Blocks.POLISHED_BLACKSTONE_BRICKS))
-                    .leavesTarget(Set.of(Blocks.BONE_BLOCK))
+                    .leavesTarget(List.of(Blocks.BONE_BLOCK))
                     .growableOn(BlockPredicate.matchesBlocks(Blocks.NETHERRACK, Blocks.SOUL_SOIL))
                     .maxLogDepth(4)
-                    .orientation(TreeFromStructureNBTConfig.Orientation.UPSIDE_DOWN)
+                    .orientation(TreeFromStructureNBTConfigV2.Orientation.UPSIDE_DOWN)
                     .treeLogFilterBehavior(TreeLogFilterBehavior.PASSTHROUGH)
                     .build()
     );
