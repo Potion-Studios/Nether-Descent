@@ -13,11 +13,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.function.BiConsumer;
 
-public class ChestLootGenerator implements LootTableSubProvider {
-    ChestLootGenerator() {
-
-    }
-
+public record ChestLootGenerator() implements LootTableSubProvider {
     @Override
     public void generate(@NotNull BiConsumer<ResourceLocation, LootTable.Builder> output) {
         output.accept(NetherDescent.id("chests/nether_bridge"),
