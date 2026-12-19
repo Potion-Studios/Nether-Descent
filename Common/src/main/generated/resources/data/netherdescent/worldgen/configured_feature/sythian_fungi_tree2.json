@@ -1,5 +1,5 @@
 {
-  "type": "ohthetreesyoullgrow:tree_from_nbt_v1",
+  "type": "ohthetreesyoullgrow:tree_from_nbt_v2",
   "config": {
     "base_location": "netherdescent:features/trees/sythian/sythian_fungi_trunk2",
     "can_grow_on_filter": {
@@ -53,12 +53,15 @@
         "min_inclusive": 10
       }
     },
-    "leaves_provider": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "Name": "netherdescent:sythian_wart_block"
+    "height_limit_behavior": "WORLD_HEIGHT_PASS_REMOVE_BLOCKS",
+    "leaves_provider": [
+      {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "netherdescent:sythian_wart_block"
+        }
       }
-    },
+    ],
     "leaves_target": [
       "minecraft:oak_leaves"
     ],
@@ -75,7 +78,9 @@
       "minecraft:oak_log"
     ],
     "max_log_depth": 4,
-    "place_from_nbt": [],
+    "orientation": "STANDARD",
+    "random_rotation": true,
+    "replace_from_nbt": {},
     "tree_filter_behavior": "PASSTHROUGH"
   }
 }

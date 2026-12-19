@@ -73,7 +73,7 @@ public class AdvancementGenerator implements ForgeAdvancementProvider.Advancemen
 				.parent(arisian_undergrowth)
 				.requirements(RequirementsStrategy.OR)
 				.addCriterion("step_on_arisian_blossom", PlayerTrigger.TriggerInstance.located(EntityPredicate.Builder.entity().steppingOn(LocationPredicate.Builder.location().setBlock(BlockPredicate.Builder.block().of(NetherDescentBlocks.ARISIAN_LEAVES.get()).build()).build()).build()))
-				.addCriterion("step_on_arisian_leaves", PlayerTrigger.TriggerInstance.located(LocationPredicate.Builder.location().setBlock(BlockPredicate.Builder.block().of(NetherDescentBlocks.ARISIAN_BLOSSOM.getBlock()).build()).build()))
+				.addCriterion("step_on_arisian_leaves", PlayerTrigger.TriggerInstance.located(LocationPredicate.Builder.location().setBlock(BlockPredicate.Builder.block().of(NetherDescentBlocks.ARISIAN_BLOSSOM.get()).build()).build()))
 				.display(
 						NetherDescentBlocks.ARISIAN_LEAVES.get(),
 						translateAble("step_on_arisian_leaves_blossom.title"),

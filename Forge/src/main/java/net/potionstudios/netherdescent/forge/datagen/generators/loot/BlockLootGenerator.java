@@ -84,7 +84,7 @@ class BlockLootGenerator extends BlockLootSubProvider {
         add(NetherDescentBlocks.CRIMSON_BLACKSTONE_NYLIUM.get(), (arg) -> createSingleItemTableWithSilkTouch(arg, Blocks.BLACKSTONE));
 
         dropSelf(NetherDescentBlocks.ARISIAN_DANDELIONS.get());
-        dropSelf(NetherDescentBlocks.ARISIAN_BLOSSOM.getBlock());
+        dropSelf(NetherDescentBlocks.ARISIAN_BLOSSOM.get());
         dropOther(NetherDescentBlocks.SYTHIAN_FARMLAND.get(), NetherDescentBlocks.SYTHIAN_SOIL.get());
         add(NetherDescentBlocks.BLUE_NETHER_GOLD_ORE.get(), (arg2) -> createSilkTouchDispatchTable(arg2, this.applyExplosionDecay(arg2, LootItem.lootTableItem(Items.GOLD_NUGGET).apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 6.0F))).apply(ApplyBonusCount.addOreBonusCount(Enchantments.BLOCK_FORTUNE)))));
         add(NetherDescentBlocks.BLUE_NETHER_QUARTZ_ORE.get(), (arg) -> this.createOreDrop(arg, Items.QUARTZ));
@@ -104,7 +104,7 @@ class BlockLootGenerator extends BlockLootSubProvider {
                     ));
         add(NetherDescentBlocks.EMBUR_MOSS_CARPET.get(), this::createMossyCarpetBlockDrops);
         add(NetherDescentBlocks.ARISIAN_MOSS_CARPET.get(), this::createMossyCarpetBlockDrops);
-        add(NetherDescentBlocks.ARISIAN_LEAVES.get(), createLeavesDrops(NetherDescentBlocks.ARISIAN_LEAVES.get(), NetherDescentBlocks.ARISIAN.growerItem().getBlock(), NORMAL_LEAVES_SAPLING_CHANCES));
+        add(NetherDescentBlocks.ARISIAN_LEAVES.get(), createLeavesDrops(NetherDescentBlocks.ARISIAN_LEAVES.get(), NetherDescentBlocks.ARISIAN.growerItem().get(), NORMAL_LEAVES_SAPLING_CHANCES));
 
         add(NetherDescentBlocks.PENDORITE_CAMPFIRE.get(), (block) -> createSilkTouchDispatchTable(block, this.applyExplosionCondition(block, LootItem.lootTableItem(NetherDescentItems.PENDORITE_INGOT.get()).apply(SetItemCountFunction.setCount(ConstantValue.exactly(2.0F))))));
     }
