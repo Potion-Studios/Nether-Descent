@@ -73,6 +73,11 @@ class BlockLootGenerator extends BlockLootSubProvider {
                     dropSelf(block);
                 else NetherDescent.LOGGER.warn("Block {} has no loot table defined and does not have a corresponding item, skipping loot table generation.", ForgeRegistries.BLOCKS.getKey(block));
         });
+        add(NetherDescentBlocks.ARISIAN.bookshelf(), arg -> createSingleItemTableWithSilkTouch(arg, Items.BOOK, ConstantValue.exactly(3.0F)));
+        add(NetherDescentBlocks.EMBUR.bookshelf(), arg -> createSingleItemTableWithSilkTouch(arg, Items.BOOK, ConstantValue.exactly(3.0F)));
+        add(NetherDescentBlocks.SYTHIAN.bookshelf(), arg -> createSingleItemTableWithSilkTouch(arg, Items.BOOK, ConstantValue.exactly(3.0F)));
+        add(NetherDescentBlocks.WAILING.bookshelf(), arg -> createSingleItemTableWithSilkTouch(arg, Items.BOOK, ConstantValue.exactly(3.0F)));
+
         add(NetherDescentBlocks.EMBUR_NYLIUM.get(), (arg) -> this.createSingleItemTableWithSilkTouch(arg, NetherDescentBlocks.BLUE_NETHERRACK.get()));
         add(NetherDescentBlocks.SYTHIAN_NYLIUM.get(), (arg) -> createSingleItemTableWithSilkTouch(arg, Blocks.NETHERRACK));
         add(NetherDescentBlocks.WAILING_NYLIUM.get(), (arg) -> createSingleItemTableWithSilkTouch(arg, Blocks.SOUL_SOIL));
