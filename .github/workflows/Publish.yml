@@ -90,6 +90,20 @@ jobs:
           echo "Notes extracted:"
           cat release_notes.txt
 
+      - name: Stage release jars
+        if: steps.gate.outputs.is_release == 'true'
+        run: |
+          rm -rf release-assets && mkdir -p release-assets
+          find fabric/build/libs forge/build/libs neoforge/build/libs \
+            Fabric/build/libs Forge/build/libs NeoForge/build/libs \
+            -type f -name "*.jar" \
+            ! -name "*-dev-shadow.jar" \
+            ! -name "*-sources.jar" \
+            ! -name "*-dev.jar" \
+            ! -name "*-shadow.jar" \
+            -exec cp -f {} release-assets/ \; 2>/dev/null || true
+          ls -la release-assets
+
       - name: Create GitHub Release
         if: steps.gate.outputs.is_release == 'true' && steps.release_check.outputs.release_exists == 'false'
         uses: softprops/action-gh-release@v3
@@ -97,13 +111,7 @@ jobs:
           tag_name: ${{ steps.gate.outputs.version }}
           name: ${{ steps.gate.outputs.version }}
           body_path: release_notes.txt
-          files: |
-            Fabric/build/libs/*.jar
-            Forge/build/libs/*.jar
-            NeoForge/build/libs/*.jar
-            !**/build/libs/*-dev-shadow.jar
-            !**/build/libs/*-sources.jar
-            !**/build/libs/*-dev.jar
+          files: release-assets/*.jar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -113,22 +121,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${{ steps.gate.outputs.version }}"
-          gh release view "$TAG" --json assets --jq '.assets[].name' |
-            while IFS= read -r asset; do
-              case "$asset" in
-                *-dev-shadow.jar|*-sources.jar|*-dev.jar)
-                  gh release delete-asset "$TAG" "$asset" --yes
-                  ;;
-              esac
-            done
-
-          find Fabric/build/libs NeoForge/build/libs Forge/build/libs \
-            -type f \
-            -name "*.jar" \
-            ! -name "*-dev-shadow.jar" \
-            ! -name "*-sources.jar" \
-            ! -name "*-dev.jar" \
-            -print0 2>/dev/null | xargs -0 -r gh release upload "$TAG" --clobber
+          if compgen -G "release-assets/*.jar" > /dev/null; then
+            gh release upload "$TAG" release-assets/*.jar --clobber
+          else
+            echo "No staged jars found to upload."
+          fi
 
       - name: Bump patch version and add SNAPSHOT
         if: steps.gate.outputs.is_release == 'true' && steps.release_check.outputs.release_exists == 'false'
