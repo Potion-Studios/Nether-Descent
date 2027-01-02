@@ -35,8 +35,9 @@ public class HornetNestDecorator extends TreeDecorator {
         if (MobSpawnConfig.INSTANCE.hornet.value()) {
             RandomSource randomSource = context.random();
             if (!(randomSource.nextFloat() >= this.probability)) {
-                List<BlockPos> list = context.leaves();
                 List<BlockPos> list2 = context.logs();
+                if (list2.isEmpty()) return;
+                List<BlockPos> list = context.leaves();
                 int i = !list.isEmpty()
                         ? Math.max(list.getFirst().getY() - 1, list2.getFirst().getY() + 1)
                         : Math.min(list2.getFirst().getY() + 1 + randomSource.nextInt(3), list2.getLast().getY());
